@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="”utf-8”" />
+    <title>Online Books</title>
+    <link rel="stylesheet" href="mystyle.css" />
+  </head>
+  <body>
+    <h1>The strange case of Dr. Jekyll and Mr. Hyde</h1>
+    <h2>Story of the Door</h2>
+    <p>
+      <span class="special">Mr. Utterson the lawyer</span> was a man of a rugged
+      countenance that was never lighted by a smile; cold, scanty and
+      embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary
+      and yet somehow lovable.
+    </p>
+
+    <p style="font-weight: bold; color: green">
+      At friendly meetings, and when the wine was to his taste, something
+      eminently human beaconed from his eye; something indeed which never found
+      its way into his talk, but which spoke not only in these silent symbols of
+      the after-dinner face, but more often and loudly in the acts of his life.
+    </p>
+    <img
+      src="myimage.jpg"
+      alt="Web-designing and Multimedia Technology"
+      width="300"
+    />
+    <ol>
+      <li><a href="chapters/ch1.html">Story of the Door</a></li>
+      <li><a href="chapters/ch2.html">Search for Mr Hyde</a></li>
+      <li><a href="chapters/ch3.html">Dr Jekyll was Quite at Ease</a></li>
+      <li><a href="chapters/ch4.html">The Carew Murder Case</a></li>
+    </ol>
+
+    <h1>Chapters</h1>
+
+    <table border="1">
+      <tr>
+        <th>Info \ Chapter</th>
+        <th colspan="4">Chapters 1 - 4</th>
+      </tr>
+
+      <tr>
+        <th rowspan="2">Titles and<br />pages</th>
+        <td>Story of the<br />Door</td>
+        <td>Search for Mr<br />Hyde</td>
+        <td>Dr Jekyll was<br />Quite and at<br />Ease</td>
+        <td>The Carew<br />Murder Case</td>
+      </tr>
+
+      <tr>
+        <td>5 - 12</td>
+        <td>13 - 25</td>
+        <td>26 - 30</td>
+        <td>31 - 37</td>
+      </tr>
+    </table>
+
+    <h2>Registration Form</h2>
+
+    <form action="#" method="post">
+      <div>
+        <label for="name">Name and Surname</label>
+        <input type="text" id="name" name="name_surname" />
+      </div>
+
+      <div class="gender-group">
+        <label>Gender</label>
+        <input type="radio" id="male" name="gender" value="M" />
+        <label for="male">M</label>
+        <input type="radio" id="female" name="gender" value="F" />
+        <label for="female">F</label>
+      </div>
+
+      <div class="checkbox-group">
+        <label>I heard about this service through</label>
+        <input type="checkbox" id="internet" name="source" value="Internet" />
+        <label for="internet">Internet</label>
+        <input type="checkbox" id="press" name="source" value="Press" />
+        <label for="press">Press</label>
+        <input
+          type="checkbox"
+          id="television"
+          name="source"
+          value="Television"
+        />
+        <label for="television">Television</label>
+      </div>
+
+      <div>
+        <label for="frequency">I wish to receive a message every</label>
+        <select id="frequency" name="message_frequency">
+          <option value="" disabled selected>- Frequency -</option>
+          <option value="daily">Daily</option>
+          <option value="weekly">Weekly</option>
+          <option value="monthly">Monthly</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" cols="40"></textarea>
+      </div>
+
+      <div>
+        <input type="submit" value="Send" />
+      </div>
+    </form>
+  </body>
+</html>
